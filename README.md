@@ -1,5 +1,7 @@
 # Principios SOLID con ejemplos simples usando clases de autos
 
+SOLID es un conjunto de cinco principios de diseño orientado a objetos cuyo objetivo es crear software mantenible, extensible, testeable y desacoplado.
+
 ## S — Principio de Responsabilidad Única
 Una clase debe tener una sola responsabilidad.
 
